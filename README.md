@@ -4,7 +4,7 @@ This repository contains deliverables from CS300: Data Structures and Algorithms
 
 ## Contents
 
-### ? Portfolio Artifacts ? CS 300
+### 📁 Portfolio Artifacts 📁 CS 300
 
 **Artifact 1:** [2-3 Assignment: Vector Sorting](Vector_Sorting/filename_here)
 
