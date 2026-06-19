@@ -34,11 +34,11 @@ This repository contains deliverables from CS300: Data Structures and Algorithms
 
 * **Tree Data Structure Pseudocode:** Design and evaluation of a binary search tree solution through pseudocode and algorithm planning.
 
-**Artifact 8:** [6-2 Project One](Project_One/filename_here)
+**Artifact 8:** [6-2 Project One](Project_One/)
 
 * **Project One:** Final comparison and evaluation of vectors, hash tables, and binary search trees to determine the most effective solution for the given problem.
 
-**Artifact 9:** [7-1 Project Two](Project_Two/filename_here)
+**Artifact 9:** [7-1 Project Two](Project_Two/)
 
 * **Project Two:** University Course Planning Application developed in C++ utilizing data structures and algorithms to load, organize, search, and display course information.
 
